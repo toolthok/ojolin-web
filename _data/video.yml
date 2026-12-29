@@ -1,0 +1,9 @@
+# Daftar video. Hapus tanda # lalu isi. Pakai salah satu: youtube ATAU berkas.
+# youtube = kode setelah "v=" atau setelah "youtu.be/"
+# berkas  = nama file MP4 di folder video/ (usahakan di bawah 25 MB)
+#
+# - judul: Kenalan dengan Ojolin
+#   youtube: KODE_VIDEO
+#
+# - judul: Cara pakai widget
+#   berkas: widget.mp4

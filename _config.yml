@@ -1,0 +1,9 @@
+title: Ojolin
+description: Pencatat kerja dan penghitung pendapatan bersih untuk driver ojol. Bukan bot.
+lang: id
+url: https://toolthok.github.io
+baseurl: /ojolin-web
+timezone: Asia/Jakarta
+permalink: /artikel/:title/
+unduh: https://github.com/toolthok/ojolin-web/releases/latest
+masukan: https://github.com/toolthok/ojolin-web/issues

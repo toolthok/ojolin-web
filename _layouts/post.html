@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article class="lebar teks">
+<p class="tanggal">{{ page.date | date: "%d-%m-%Y" }}</p>
+<h1>{{ page.title }}</h1>
+{{ content }}
+<p><a class="tombol" href="{{ site.unduh }}">Unduh Ojolin</a></p>
+<p><a href="{{ '/artikel.html' | relative_url }}">← Semua artikel</a></p>
+</article>

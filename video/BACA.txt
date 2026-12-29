@@ -1,0 +1,1 @@
+Taruh berkas MP4 di folder ini, lalu daftarkan di _data/video.yml

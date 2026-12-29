@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.url == "/" %}Ojolin – pencatat kerja driver ojol{% else %}{{ page.title }} – Ojolin{% endif %}</title>
+<meta name="description" content="{{ page.ringkas | default: site.description }}">
+<meta property="og:title" content="{{ page.title | default: site.title }}">
+<meta property="og:description" content="{{ page.ringkas | default: site.description }}">
+<meta property="og:image" content="{{ '/assets/logo.png' | absolute_url }}">
+<link rel="icon" href="{{ '/assets/logo.png' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/gaya.css' | relative_url }}">
+</head>
+<body>
+<header><div class="lebar nav">
+<a class="merek" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo.png' | relative_url }}" alt="" width="30" height="30">Ojolin</a>
+<nav><a href="{{ '/#video' | relative_url }}">Video</a><a href="{{ '/artikel.html' | relative_url }}">Artikel</a><a class="kecil" href="{{ site.unduh }}">Unduh</a></nav>
+</div></header>
+<main>
+{{ content }}
+</main>
+<footer><div class="lebar">
+<p><a href="{{ '/' | relative_url }}">Beranda</a> · <a href="{{ '/artikel.html' | relative_url }}">Artikel</a> · <a href="{{ '/privasi.html' | relative_url }}">Privasi</a> · <a href="{{ site.masukan }}">Beri masukan</a></p>
+<p>Ojolin tidak berafiliasi dengan, tidak disetujui, dan tidak didukung oleh Gojek, Grab, Shopee, Maxim, inDrive, atau platform mana pun.</p>
+</div></footer>
+</body>
+</html>
